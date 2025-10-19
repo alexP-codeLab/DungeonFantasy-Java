@@ -1,0 +1,7 @@
+# Compiled class files
+/bin/
+
+# IDE settings
+.settings/
+.classpath
+.project
